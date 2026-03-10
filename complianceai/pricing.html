@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ComplianceAI | Pricing</title>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/typography.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/navigation.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/pages/pricing.css" />
+  </head>
+  <body class="bg-base text-primary" data-page="pricing">
+    <div id="site-header"></div>
+    <main id="main-content">
+      <section class="section section--sm page-hero">
+        <div class="container container--narrow text-center flow reveal">
+          <p class="label text-accent">Pricing</p>
+          <h1 class="display-2">Simple pricing for every growth stage.</h1>
+          <p class="text-secondary">Start free, scale when your compliance program grows.</p>
+          <div class="billing-toggle" data-billing-toggle>
+            <button class="billing-toggle__btn is-active" type="button" data-billing="monthly">Monthly</button>
+            <button class="billing-toggle__btn" type="button" data-billing="annual">Annual <span class="badge badge--accent">Save 20%</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--sm">
+        <div class="container grid grid--3 pricing-grid">
+          <article class="card card--pricing reveal">
+            <p class="label">Starter</p>
+            <p class="price"><span data-price-monthly="29" data-price-annual="23">$29</span><small>/mo</small></p>
+            <ul class="flow text-secondary">
+              <li>Up to 5 team members</li>
+              <li>Core control monitoring</li>
+              <li>Email support</li>
+            </ul>
+            <button class="btn btn--ghost btn--full" type="button">Choose Starter</button>
+          </article>
+
+          <article class="card card--pricing card--accent plan-popular reveal">
+            <p class="badge badge--accent">Most Popular</p>
+            <p class="label">Pro</p>
+            <p class="price"><span data-price-monthly="99" data-price-annual="79">$99</span><small>/mo</small></p>
+            <ul class="flow text-secondary">
+              <li>Up to 25 team members</li>
+              <li>Automation workflows</li>
+              <li>Framework mapping</li>
+            </ul>
+            <button class="btn btn--primary btn--full" type="button">Choose Pro</button>
+          </article>
+
+          <article class="card card--pricing reveal">
+            <p class="label">Business</p>
+            <p class="price"><span data-price-monthly="249" data-price-annual="199">$249</span><small>/mo</small></p>
+            <ul class="flow text-secondary">
+              <li>Unlimited members</li>
+              <li>SSO + advanced controls</li>
+              <li>Priority support</li>
+            </ul>
+            <button class="btn btn--ghost btn--full" type="button">Choose Business</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--sm reveal">
+        <div class="container card table-wrap">
+          <h2 class="heading-2">Feature comparison</h2>
+          <table class="compare-table">
+            <thead>
+              <tr><th>Feature</th><th>Starter</th><th>Pro</th><th>Business</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Controls monitored</td><td>25</td><td>100</td><td>Unlimited</td></tr>
+              <tr><td>Automation rules</td><td>5</td><td>50</td><td>Unlimited</td></tr>
+              <tr><td>Framework support</td><td>1</td><td>4</td><td>All</td></tr>
+              <tr><td>SSO/SAML</td><td>—</td><td>Optional</td><td>Included</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section section--sm">
+        <div class="container container--narrow reveal">
+          <h2 class="heading-2 text-center">Pricing FAQ</h2>
+          <div class="faq" data-accordion>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">Can I switch plans anytime?</button>
+              <div class="faq-panel"><p class="text-secondary">Yes, upgrades and downgrades apply instantly with prorated billing.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">Do you offer refunds?</button>
+              <div class="faq-panel"><p class="text-secondary">We provide a 14-day money-back guarantee for annual plans.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false">Is there a contract?</button>
+              <div class="faq-panel"><p class="text-secondary">No contract for Starter/Pro. Business can be monthly or annual.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--sm">
+        <div class="container card split--60-40 reveal">
+          <div class="flow">
+            <p class="label">Enterprise</p>
+            <h2 class="heading-2">Need custom controls, SLA, and dedicated support?</h2>
+            <p class="text-secondary">Talk to sales for enterprise pricing and onboarding.</p>
+          </div>
+          <div class="flex flex--col">
+            <button class="btn btn--outline btn--lg" type="button">Contact Sales</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--sm">
+        <div class="container container--narrow card text-center flow reveal">
+          <h2 class="heading-2">Start free — no credit card required</h2>
+          <button class="btn btn--primary btn--lg" type="button">Start Free Trial</button>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+
+    <script src="js/core/nav.js" defer></script>
+    <script src="js/core/scroll.js" defer></script>
+    <script src="js/core/theme.js" defer></script>
+    <script src="js/components/accordion.js" defer></script>
+    <script src="js/components/tabs.js" defer></script>
+    <script src="js/components/modal.js" defer></script>
+    <script src="js/components/toast.js" defer></script>
+    <script src="js/components/counter.js" defer></script>
+    <script src="js/pages/pricing.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+.featured-post { align-items: center; }
+.blog-filters .badge { cursor: pointer; }
+.blog-filters .is-active { border-color: var(--color-border-accent); color: var(--color-accent-primary); }
+.blog-grid { align-items: stretch; }
+.card--blog h3 { min-height: 3.3em; }
+.newsletter-inline { align-items: center; }
+@media (max-width: 900px) { .card--blog h3 { min-height: auto; } }

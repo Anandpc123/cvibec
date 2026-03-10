@@ -1,0 +1,71 @@
+<header class="site-header" role="banner" data-sticky-header>
+  <div class="container">
+    <div class="site-header__inner flex--between">
+      <a href="index.html" class="site-header__brand" aria-label="ComplianceAI home">
+        <span class="site-header__logomark" aria-hidden="true">◉</span>
+        <span class="site-header__wordmark heading-4">ComplianceAI</span>
+      </a>
+
+      <button
+        class="site-header__hamburger btn btn--ghost btn--icon"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        data-mobile-menu-toggle
+      >
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list flex" role="list">
+          <li><a class="site-nav__link" href="features.html">Features</a></li>
+          <li><a class="site-nav__link" href="pricing.html">Pricing</a></li>
+          <li><a class="site-nav__link" href="blog.html">Blog</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__cta-cluster flex" aria-label="Account actions">
+        <a href="#" class="btn btn--ghost btn--sm">Log In</a>
+        <button class="btn btn--primary btn--sm" type="button" data-open-modal="trial">
+          Start Free Trial
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true" data-mobile-menu>
+    <div class="container">
+      <div class="mobile-menu__inner flow--lg">
+        <div class="flex--between">
+          <span class="heading-4">Menu</span>
+          <button
+            class="btn btn--ghost btn--icon"
+            type="button"
+            aria-label="Close navigation menu"
+            data-mobile-menu-close
+          >
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
+
+        <nav aria-label="Mobile navigation">
+          <ul class="mobile-menu__links flow" role="list">
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="mobile-menu__actions flow">
+          <a href="#" class="btn btn--ghost btn--full">Log In</a>
+          <button class="btn btn--primary btn--full" type="button" data-open-modal="trial">
+            Start Free Trial
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
